@@ -1,27 +1,32 @@
-# IlegalStack
+IlegalStack
 
-Plugin anti-dupe dan anti-exploit Minecraft oleh KingBrezz, beserta wiki-nya.
+A Minecraft server protection plugin designed to detect and prevent duplication exploits, unintended vanilla mechanics, and other gameplay issues that can affect server integrity.
 
-| Folder | Isi |
-|---|---|
-| `base/` | Jar asli 1.0.0 (hanya bytecode, **source Java aslinya tidak ada**) |
-| `common/` | Source perbaikan, alat patch, dan tes (dipakai Legacy dan Modern) |
-| `legacy/` | `plugin.yml` dan manifest untuk Minecraft 1.8–1.19 |
-| `modern/` | `plugin.yml` dan manifest untuk Minecraft 1.20–26.4 |
-| `web/` | Wiki (GitHub Pages) |
-| `dist/` | Jar hasil build |
+Links
 
-## Build
-Butuh JDK 21: `bash build.sh && bash test.sh`
+(NOTE: ALWAYS DOWNLOAD ILEGALSTACK FROM THE OFFICIAL PROJECT LINKS. NEVER TRUST UNOFFICIAL WEBSITES, MODIFIED JAR FILES, OR RANDOM DOWNLOAD LINKS CLAIMING TO PROVIDE OFFICIAL BUILDS. UNVERIFIED FILES MAY CONTAIN MALICIOUS CODE THAT CAN COMPROMISE YOUR SERVER.)
 
-## Pasang di GitHub
-1. Upload semua isi folder ini ke branch `main`, termasuk `.github`.
-2. Settings → Pages → Source: **GitHub Actions**.
+- "SpigotMC" (https://www.spigotmc.org/resources/dupefixer-illegalstack-cleaner.141911/) - Official Plugin Page
+- "Website & Wiki" (https://itzbrezzx.github.io/IllegalStack/) - Documentation and Guides
+- "Downloads" (https://itzbrezzx.github.io/IllegalStack/#downloads) - Modern and Legacy Builds
+- "Discord" (https://discord.gg/a35JFVha) - Community & Support
 
-## Update
-1. Ubah kode di `common/`, lalu `python3 bump.py 1.3.0`.
-2. Perbarui link download di `web/index.html`, lalu commit dan push. Wiki otomatis ter-deploy.
-3. Rilis jar: `git tag v1.3.0 && git push origin v1.3.0`.
+Building this project
 
-## Status uji
-Lolos verifikasi bytecode dan simulasi. **Belum diuji di server Minecraft asli.**
+Gradle is the recommended way to build IlegalStack from source.
+
+Use the following command in the main project directory:
+
+./gradlew clean build
+
+On Windows, use:
+
+gradlew.bat clean build
+
+The generated build files can be found in:
+
+build/libs/
+
+Check the generated JAR files and select the appropriate build for your Minecraft server version.
+
+For version compatibility and additional build information, refer to the "official documentation" (https://itzbrezzx.github.io/IllegalStack/).
