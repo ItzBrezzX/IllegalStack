@@ -1,32 +1,22 @@
 IlegalStack
 
-A Minecraft server protection plugin designed to detect and prevent duplication exploits, unintended vanilla mechanics, and other gameplay issues that can affect server integrity.
+A Minecraft server protection plugin dedicated to fixing glitches and exploits that can affect server integrity.
 
 Links
 
-(NOTE: ALWAYS DOWNLOAD ILEGALSTACK FROM THE OFFICIAL PROJECT LINKS. NEVER TRUST UNOFFICIAL WEBSITES, MODIFIED JAR FILES, OR RANDOM DOWNLOAD LINKS CLAIMING TO PROVIDE OFFICIAL BUILDS. UNVERIFIED FILES MAY CONTAIN MALICIOUS CODE THAT CAN COMPROMISE YOUR SERVER.)
+(NOTE: CONCERNING CUSTOM, UNRELEASED, OR SPECIAL BUILDS, THE ONLY PLACE YOU SHOULD EVER DOWNLOAD THIS OR ANY OTHER PLUGIN IS DIRECTLY FROM THE OFFICIAL PROJECT LINKS. NEVER TRUST SOMEONE RANDOMLY MESSAGING YOU OR JOINING YOUR SERVER CLAIMING TO HAVE A NEW VERSION. UNVERIFIED FILES MAY CONTAIN MALICIOUS CODE TO TAKE OVER OR DESTROY YOUR SERVER!)
 
-- "SpigotMC" (https://www.spigotmc.org/resources/dupefixer-illegalstack-cleaner.141911/) - Official Plugin Page
-- "Website & Wiki" (https://itzbrezzx.github.io/IllegalStack/) - Documentation and Guides
-- "Downloads" (https://itzbrezzx.github.io/IllegalStack/#downloads) - Modern and Legacy Builds
+- "Website" (https://itzbrezzx.github.io/IllegalStack/) - Official Project Website
+- "Downloads" (https://itzbrezzx.github.io/IllegalStack/#downloads) - Official Download Link
+- "Wiki" (https://itzbrezzx.github.io/IllegalStack/) - Documentation
 - "Discord" (https://discord.gg/a35JFVha) - Community & Support
 
 Building this project
 
-Gradle is the recommended way to build IlegalStack from source.
+Gradle is the recommended way to build the project. Use "./gradlew clean build" in the main project directory to build IlegalStack.
 
-Use the following command in the main project directory:
+The generated build files are located in:
 
-./gradlew clean build
+"build/libs/"
 
-On Windows, use:
-
-gradlew.bat clean build
-
-The generated build files can be found in:
-
-build/libs/
-
-Check the generated JAR files and select the appropriate build for your Minecraft server version.
-
-For version compatibility and additional build information, refer to the "official documentation" (https://itzbrezzx.github.io/IllegalStack/).
+Check the generated JAR files and select the appropriate build for your Minecraft version.
