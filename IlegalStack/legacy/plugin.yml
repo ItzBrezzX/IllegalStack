@@ -1,0 +1,33 @@
+name: IlegalStack
+version: "@VERSION@-legacy"
+main: me.kingbrezz.ilegalstack.IlegalStack
+api-version: '1.13'
+folia-supported: true
+authors: [KingBrezz]
+description: Dupe and exploit protection
+softdepend: [Magic, Factions, NBTAPI, ProtocolLib, Slimefun, CraftingStore, DynamicShop, ClueScrolls, mcMMO, JetsMinions, SmartInvs, FactionsX]
+loadbefore: [MythicDrops]
+commands:
+  istack:
+    description: IlegalStack admin command
+    permission: ilegalstack.help
+    usage: /istack
+permissions:
+  ilegalstack.admin:
+    description: Protections admin
+    default: op
+  ilegalstack.help:
+    description: Use /istack
+    default: op
+  ilegalstack.notify:
+    description: Offense notifications
+    default: op
+  ilegalstack.enchantbypass:
+    description: Bypass enchant limits
+    default: false
+  ilegalstack.removeitemsoftypebypass:
+    description: Bypass remove-item-type checks
+    default: false
+  ilegalstack.overstack:
+    description: Bypass overstack limits
+    default: false

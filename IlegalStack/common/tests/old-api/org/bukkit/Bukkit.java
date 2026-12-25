@@ -1,0 +1,2 @@
+package org.bukkit;
+public class Bukkit { public static org.bukkit.plugin.PluginManager pm; public static Server getServer(){ return new Server(){}; } public static String getBukkitVersion(){ return "1.8.8-R0.1-SNAPSHOT"; } public static org.bukkit.plugin.PluginManager getPluginManager(){ return pm; } public static java.util.logging.Logger getLogger(){ return java.util.logging.Logger.getGlobal(); } }
